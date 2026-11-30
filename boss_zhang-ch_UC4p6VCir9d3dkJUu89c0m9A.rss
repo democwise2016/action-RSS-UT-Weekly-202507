@@ -1,0 +1,161 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:media="http://www.rssboard.org/media-rss" version="2.0">
+  <channel>
+    <title><![CDATA[老张是大佬 裝 電腦[YT+]]]></title>
+    <link>http://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</link>
+    <image>
+      <url>https://yt3.ggpht.com/ytc/AIdro_lLFI1pwSj-Pn9k67nIIUJHwZRvxp_V7mdkfsv6bmNL=s88-c-k-c0x00ffffff-no-rj</url>
+      <title>老张是大佬 裝 電腦[YT+]</title>
+      <link>http://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</link>
+    </image>
+    <language>en-us</language>
+    <atom:link href="https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A" rel="self" type="application/rss+xml"/>
+    <copyright><![CDATA[老张是大佬 裝 電腦[YT+]]]></copyright>
+    <itunes:author><![CDATA[老张是大佬 裝 電腦[YT+]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[
+      我是老张，大家好<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</a>
+      ]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[
+      我是老张，大家好<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</a>
+      ]]>
+    </description>
+    <itunes:owner>
+      <itunes:name><![CDATA[老张是大佬 裝 電腦[YT+]]]></itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://yt3.ggpht.com/ytc/AIdro_lLFI1pwSj-Pn9k67nIIUJHwZRvxp_V7mdkfsv6bmNL=s88-c-k-c0x00ffffff-no-rj"/>
+<item>
+      <title><![CDATA[5XX 1TB全新NVME固态硬盘是什么坑？明知山有虎]]></title>
+      <link>https://www.youtube.com/watch?v=dpndZj9ED2M</link>
+      <itunes:title><![CDATA[5XX 1TB全新NVME固态硬盘是什么坑？明知山有虎]]></itunes:title>
+      <itunes:author><![CDATA[老张是大佬]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/dpndZj9ED2M/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=dpndZj9ED2M">https://www.youtube.com/watch?v=dpndZj9ED2M</a></p><h1>值得閱讀的理由</h1><ul><li>揭露市面上超低價白牌 NVMe 固態硬碟在主控、顆粒與用料上的真實情況。</li><li>了解看似全新但出廠自帶分區的「礦盤」或翻新盤潛在陷阱與風險。</li><li>透過實際全盤寫入與掉速測試，看清低價固態硬碟快取用盡後的極端效能下限。</li></ul><hr /><h1>摘要</h1><h2>超低價固態硬碟開箱與硬體規格</h2><p>作者為了替觀眾實測避坑，在雙十一過後購入了一款售價僅 599 元且包裝簡陋的 1TB <strong>NVMe 固態硬碟</strong>。該硬碟採用 <strong>PCIe 3.0 x4</strong> 協議與國產<strong>得一微主控</strong>，內部為無外置快取（<strong>DRAM-less</strong>）設計，並搭載了威剛顆粒與金屬散熱貼紙。儘管商家宣稱採用 TLC 顆粒並提供<strong>五年質保</strong>，但在缺乏知名品牌與實體保障的情況下，售後服務與耐久度依舊相當堪憂。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/dpndZj9ED2M_100.jpg" /></p><h2>詭異的出廠狀態與預先分區</h2><p>將硬碟裝上散熱片並上機檢測後，雖然檢測軟體顯示 <strong>SMART 資訊</strong>中的讀寫量為零、通電時間也為零小時，但在系統的磁碟管理中，這塊硬碟居然已經預先存在一個劃分好的 <strong>exFAT 分區</strong>。這種宣稱全新卻「自帶磁碟分區」的異常現象，讓作者對該硬碟的真實出廠背景產生了強烈的懷疑與不安。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/dpndZj9ED2M_160.jpg" /></p><h2>斷崖式掉速測試與異常低溫</h2><p>在隨後進行的真實寫入測試中，該硬碟起初能跑出約 <strong>1500 MB/s</strong> 的讀寫水準，但寫入僅約 <strong>13GB</strong> 耗盡模擬快取後，速度便斷崖式暴跌至 <strong>50 MB/s</strong> 左右，傳輸表現甚至比傳統機械硬碟還要緩慢。由於寫入效能過於低落，硬碟在測試過程中的<strong>發熱量極低</strong>，表面溫度甚至比主機板南橋還要涼爽，作者總結認為這種硬碟頂多只能作為要求不高的<strong>倉庫盤</strong>使用。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=dpndZj9ED2M">https://www.youtube.com/watch?v=dpndZj9ED2M</a></p><p>5XX 1TB全新NVME固态硬盘是什么坑？明知山有虎</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/dpndZj9ED2M/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=dpndZj9ED2M">https://www.youtube.com/watch?v=dpndZj9ED2M</a></p><h1>值得閱讀的理由</h1><ul><li>揭露市面上超低價白牌 NVMe 固態硬碟在主控、顆粒與用料上的真實情況。</li><li>了解看似全新但出廠自帶分區的「礦盤」或翻新盤潛在陷阱與風險。</li><li>透過實際全盤寫入與掉速測試，看清低價固態硬碟快取用盡後的極端效能下限。</li></ul><hr /><h1>摘要</h1><h2>超低價固態硬碟開箱與硬體規格</h2><p>作者為了替觀眾實測避坑，在雙十一過後購入了一款售價僅 599 元且包裝簡陋的 1TB <strong>NVMe 固態硬碟</strong>。該硬碟採用 <strong>PCIe 3.0 x4</strong> 協議與國產<strong>得一微主控</strong>，內部為無外置快取（<strong>DRAM-less</strong>）設計，並搭載了威剛顆粒與金屬散熱貼紙。儘管商家宣稱採用 TLC 顆粒並提供<strong>五年質保</strong>，但在缺乏知名品牌與實體保障的情況下，售後服務與耐久度依舊相當堪憂。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/dpndZj9ED2M_100.jpg" /></p><h2>詭異的出廠狀態與預先分區</h2><p>將硬碟裝上散熱片並上機檢測後，雖然檢測軟體顯示 <strong>SMART 資訊</strong>中的讀寫量為零、通電時間也為零小時，但在系統的磁碟管理中，這塊硬碟居然已經預先存在一個劃分好的 <strong>exFAT 分區</strong>。這種宣稱全新卻「自帶磁碟分區」的異常現象，讓作者對該硬碟的真實出廠背景產生了強烈的懷疑與不安。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/dpndZj9ED2M_160.jpg" /></p><h2>斷崖式掉速測試與異常低溫</h2><p>在隨後進行的真實寫入測試中，該硬碟起初能跑出約 <strong>1500 MB/s</strong> 的讀寫水準，但寫入僅約 <strong>13GB</strong> 耗盡模擬快取後，速度便斷崖式暴跌至 <strong>50 MB/s</strong> 左右，傳輸表現甚至比傳統機械硬碟還要緩慢。由於寫入效能過於低落，硬碟在測試過程中的<strong>發熱量極低</strong>，表面溫度甚至比主機板南橋還要涼爽，作者總結認為這種硬碟頂多只能作為要求不高的<strong>倉庫盤</strong>使用。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=dpndZj9ED2M">https://www.youtube.com/watch?v=dpndZj9ED2M</a></p><p>5XX 1TB全新NVME固态硬盘是什么坑？明知山有虎</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/dpndZj9ED2M/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=dpndZj9ED2M">https://www.youtube.com/watch?v=dpndZj9ED2M</a></p><h1>值得閱讀的理由</h1><ul><li>揭露市面上超低價白牌 NVMe 固態硬碟在主控、顆粒與用料上的真實情況。</li><li>了解看似全新但出廠自帶分區的「礦盤」或翻新盤潛在陷阱與風險。</li><li>透過實際全盤寫入與掉速測試，看清低價固態硬碟快取用盡後的極端效能下限。</li></ul><hr /><h1>摘要</h1><h2>超低價固態硬碟開箱與硬體規格</h2><p>作者為了替觀眾實測避坑，在雙十一過後購入了一款售價僅 599 元且包裝簡陋的 1TB <strong>NVMe 固態硬碟</strong>。該硬碟採用 <strong>PCIe 3.0 x4</strong> 協議與國產<strong>得一微主控</strong>，內部為無外置快取（<strong>DRAM-less</strong>）設計，並搭載了威剛顆粒與金屬散熱貼紙。儘管商家宣稱採用 TLC 顆粒並提供<strong>五年質保</strong>，但在缺乏知名品牌與實體保障的情況下，售後服務與耐久度依舊相當堪憂。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/dpndZj9ED2M_100.jpg" /></p><h2>詭異的出廠狀態與預先分區</h2><p>將硬碟裝上散熱片並上機檢測後，雖然檢測軟體顯示 <strong>SMART 資訊</strong>中的讀寫量為零、通電時間也為零小時，但在系統的磁碟管理中，這塊硬碟居然已經預先存在一個劃分好的 <strong>exFAT 分區</strong>。這種宣稱全新卻「自帶磁碟分區」的異常現象，讓作者對該硬碟的真實出廠背景產生了強烈的懷疑與不安。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/dpndZj9ED2M_160.jpg" /></p><h2>斷崖式掉速測試與異常低溫</h2><p>在隨後進行的真實寫入測試中，該硬碟起初能跑出約 <strong>1500 MB/s</strong> 的讀寫水準，但寫入僅約 <strong>13GB</strong> 耗盡模擬快取後，速度便斷崖式暴跌至 <strong>50 MB/s</strong> 左右，傳輸表現甚至比傳統機械硬碟還要緩慢。由於寫入效能過於低落，硬碟在測試過程中的<strong>發熱量極低</strong>，表面溫度甚至比主機板南橋還要涼爽，作者總結認為這種硬碟頂多只能作為要求不高的<strong>倉庫盤</strong>使用。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=dpndZj9ED2M">https://www.youtube.com/watch?v=dpndZj9ED2M</a></p><p>5XX 1TB全新NVME固态硬盘是什么坑？明知山有虎</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/dpndZj9ED2M/hqdefault.jpg"/>
+      <pubDate>2026-11-29T04:30:26.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[扫描打印闭环了 拓竹S1 3D扫描仪 拓竹式体验]]></title>
+      <link>https://www.youtube.com/watch?v=ppbpjeSZHcs</link>
+      <itunes:title><![CDATA[扫描打印闭环了 拓竹S1 3D扫描仪 拓竹式体验]]></itunes:title>
+      <itunes:author><![CDATA[老张是大佬]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ppbpjeSZHcs/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ppbpjeSZHcs">https://www.youtube.com/watch?v=ppbpjeSZHcs</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解拓竹最新推出的 S1 3D 掃描儀，解析其四種光學掃描模式與高達 0.02 毫米的工業級精度。</li><li>掌握拓竹如何運用「拓竹式體驗」顛覆傳統繁複的掃描流程，透過智慧引導與一鍵式處理大幅降低使用門檻。</li><li>見證從物件「3D 掃描」到 Bambu Studio「一鍵列印」的完整生態閉環，並探索免費內建的 AI 模型修復與高級網格編輯功能。</li></ul><hr /><h1>摘要</h1><h2>拓竹開闢新賽道：S1 3D 掃描儀開箱</h2><p>作者展示了拓竹最新發布的 <strong>S1 3D 掃描儀</strong>，強調這並非玩具等級的產品，而是具備專業實力的生財工具。原廠隨附了便攜收納箱、肩帶、傳輸線、高精度玻璃標定板以及各種尺寸的標記點。主機本身內建電池，機身搭載了具質感的<strong>金屬旋鈕、實體按鈕與觸控螢幕</strong>，兼顧便攜與外觀質感。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_46.jpg" /></p><h2>為何需要 3D 掃描？頂尖的光學硬體規格</h2><p>作者向觀眾解釋，當創客需要針對現實物體進行<strong>量身定製、工業檢測、汽車改裝、文物保存或道具製作</strong>時，3D 掃描儀便是不可或缺的工具。拓竹 S1 搭載了藍色雷射投射器、RGB 鏡頭、雙黑白鏡頭與結構光投射器，具備<strong>紅外散斑模式、藍色單線、7 線與 34 線雷射</strong>共四種掃描模式，其中藍光掃描精度最高可達 <strong>0.02 毫米</strong>，足以應對嚴苛的工業量測需求。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_134.jpg" /></p><h2>打破門檻的「拓竹式體驗」：無線連線與智慧引導</h2><p>硬體連線方面，作者將掃描儀開機後，電腦端的 <strong>Bambu Scan</strong> 軟體即可透過 Wi-Fi 自動偵測並一鍵連線，同時也支援有線邊充邊用。面對以往讓新手望而生畏的專業參數，拓竹提供了<strong>智慧推薦功能</strong>，使用者只需完成五道選擇題（如物體類型、大小、精細度與特徵），軟體便會全自動配置最佳掃描參數，甚至能<strong>一鍵移除底座平面數據</strong>，大幅簡化前置作業。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_273.jpg" /></p><h2>完全免費的專業演算法與一鍵列印閉環</h2><p>作者特別指出，以往業界在點雲運算、網格生成與 AI 補全模型時常需昂貴的付費軟體，但拓竹軟體將這些<strong>專業工具與 AI 修復功能全部免費開放</strong>。掃描完成後，軟體能自動將點雲融合成高品質網格，並支援<strong>一鍵無縫導入 Bambu Studio 進行 3D 列印</strong>，真正實現了「看到、掃描、列印、得到」的完美工作流閉環。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_404.jpg" /></p><h2>進階彩色紋理與強大的幾何修復功能</h2><p>針對高階創客與專業人士，拓竹 S1 支援<strong>特徵拼接、標記點拼接、AI 彩色圖像增強與真實紋理貼圖</strong>。在網格後製階段，軟體內建了<strong>自動補洞、網格細化/簡化、快速尺寸測量</strong>甚至手動<strong>數位雕刻修形</strong>等功能。作者最後使用彈性 TPU 材質實體列印出剛掃描完成的寵物玩具，驗證了無論是小巧細緻的雕像、複雜工件，或是分段拼接的汽車大件，S1 都能游刃有餘地勝任，持續貫徹拓竹降低創客創作門檻的核心理念。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ppbpjeSZHcs">https://www.youtube.com/watch?v=ppbpjeSZHcs</a></p><p>扫描打印闭环了 拓竹S1 3D扫描仪 拓竹式体验</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ppbpjeSZHcs/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ppbpjeSZHcs">https://www.youtube.com/watch?v=ppbpjeSZHcs</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解拓竹最新推出的 S1 3D 掃描儀，解析其四種光學掃描模式與高達 0.02 毫米的工業級精度。</li><li>掌握拓竹如何運用「拓竹式體驗」顛覆傳統繁複的掃描流程，透過智慧引導與一鍵式處理大幅降低使用門檻。</li><li>見證從物件「3D 掃描」到 Bambu Studio「一鍵列印」的完整生態閉環，並探索免費內建的 AI 模型修復與高級網格編輯功能。</li></ul><hr /><h1>摘要</h1><h2>拓竹開闢新賽道：S1 3D 掃描儀開箱</h2><p>作者展示了拓竹最新發布的 <strong>S1 3D 掃描儀</strong>，強調這並非玩具等級的產品，而是具備專業實力的生財工具。原廠隨附了便攜收納箱、肩帶、傳輸線、高精度玻璃標定板以及各種尺寸的標記點。主機本身內建電池，機身搭載了具質感的<strong>金屬旋鈕、實體按鈕與觸控螢幕</strong>，兼顧便攜與外觀質感。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_46.jpg" /></p><h2>為何需要 3D 掃描？頂尖的光學硬體規格</h2><p>作者向觀眾解釋，當創客需要針對現實物體進行<strong>量身定製、工業檢測、汽車改裝、文物保存或道具製作</strong>時，3D 掃描儀便是不可或缺的工具。拓竹 S1 搭載了藍色雷射投射器、RGB 鏡頭、雙黑白鏡頭與結構光投射器，具備<strong>紅外散斑模式、藍色單線、7 線與 34 線雷射</strong>共四種掃描模式，其中藍光掃描精度最高可達 <strong>0.02 毫米</strong>，足以應對嚴苛的工業量測需求。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_134.jpg" /></p><h2>打破門檻的「拓竹式體驗」：無線連線與智慧引導</h2><p>硬體連線方面，作者將掃描儀開機後，電腦端的 <strong>Bambu Scan</strong> 軟體即可透過 Wi-Fi 自動偵測並一鍵連線，同時也支援有線邊充邊用。面對以往讓新手望而生畏的專業參數，拓竹提供了<strong>智慧推薦功能</strong>，使用者只需完成五道選擇題（如物體類型、大小、精細度與特徵），軟體便會全自動配置最佳掃描參數，甚至能<strong>一鍵移除底座平面數據</strong>，大幅簡化前置作業。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_273.jpg" /></p><h2>完全免費的專業演算法與一鍵列印閉環</h2><p>作者特別指出，以往業界在點雲運算、網格生成與 AI 補全模型時常需昂貴的付費軟體，但拓竹軟體將這些<strong>專業工具與 AI 修復功能全部免費開放</strong>。掃描完成後，軟體能自動將點雲融合成高品質網格，並支援<strong>一鍵無縫導入 Bambu Studio 進行 3D 列印</strong>，真正實現了「看到、掃描、列印、得到」的完美工作流閉環。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_404.jpg" /></p><h2>進階彩色紋理與強大的幾何修復功能</h2><p>針對高階創客與專業人士，拓竹 S1 支援<strong>特徵拼接、標記點拼接、AI 彩色圖像增強與真實紋理貼圖</strong>。在網格後製階段，軟體內建了<strong>自動補洞、網格細化/簡化、快速尺寸測量</strong>甚至手動<strong>數位雕刻修形</strong>等功能。作者最後使用彈性 TPU 材質實體列印出剛掃描完成的寵物玩具，驗證了無論是小巧細緻的雕像、複雜工件，或是分段拼接的汽車大件，S1 都能游刃有餘地勝任，持續貫徹拓竹降低創客創作門檻的核心理念。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ppbpjeSZHcs">https://www.youtube.com/watch?v=ppbpjeSZHcs</a></p><p>扫描打印闭环了 拓竹S1 3D扫描仪 拓竹式体验</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ppbpjeSZHcs/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ppbpjeSZHcs">https://www.youtube.com/watch?v=ppbpjeSZHcs</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解拓竹最新推出的 S1 3D 掃描儀，解析其四種光學掃描模式與高達 0.02 毫米的工業級精度。</li><li>掌握拓竹如何運用「拓竹式體驗」顛覆傳統繁複的掃描流程，透過智慧引導與一鍵式處理大幅降低使用門檻。</li><li>見證從物件「3D 掃描」到 Bambu Studio「一鍵列印」的完整生態閉環，並探索免費內建的 AI 模型修復與高級網格編輯功能。</li></ul><hr /><h1>摘要</h1><h2>拓竹開闢新賽道：S1 3D 掃描儀開箱</h2><p>作者展示了拓竹最新發布的 <strong>S1 3D 掃描儀</strong>，強調這並非玩具等級的產品，而是具備專業實力的生財工具。原廠隨附了便攜收納箱、肩帶、傳輸線、高精度玻璃標定板以及各種尺寸的標記點。主機本身內建電池，機身搭載了具質感的<strong>金屬旋鈕、實體按鈕與觸控螢幕</strong>，兼顧便攜與外觀質感。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_46.jpg" /></p><h2>為何需要 3D 掃描？頂尖的光學硬體規格</h2><p>作者向觀眾解釋，當創客需要針對現實物體進行<strong>量身定製、工業檢測、汽車改裝、文物保存或道具製作</strong>時，3D 掃描儀便是不可或缺的工具。拓竹 S1 搭載了藍色雷射投射器、RGB 鏡頭、雙黑白鏡頭與結構光投射器，具備<strong>紅外散斑模式、藍色單線、7 線與 34 線雷射</strong>共四種掃描模式，其中藍光掃描精度最高可達 <strong>0.02 毫米</strong>，足以應對嚴苛的工業量測需求。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_134.jpg" /></p><h2>打破門檻的「拓竹式體驗」：無線連線與智慧引導</h2><p>硬體連線方面，作者將掃描儀開機後，電腦端的 <strong>Bambu Scan</strong> 軟體即可透過 Wi-Fi 自動偵測並一鍵連線，同時也支援有線邊充邊用。面對以往讓新手望而生畏的專業參數，拓竹提供了<strong>智慧推薦功能</strong>，使用者只需完成五道選擇題（如物體類型、大小、精細度與特徵），軟體便會全自動配置最佳掃描參數，甚至能<strong>一鍵移除底座平面數據</strong>，大幅簡化前置作業。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_273.jpg" /></p><h2>完全免費的專業演算法與一鍵列印閉環</h2><p>作者特別指出，以往業界在點雲運算、網格生成與 AI 補全模型時常需昂貴的付費軟體，但拓竹軟體將這些<strong>專業工具與 AI 修復功能全部免費開放</strong>。掃描完成後，軟體能自動將點雲融合成高品質網格，並支援<strong>一鍵無縫導入 Bambu Studio 進行 3D 列印</strong>，真正實現了「看到、掃描、列印、得到」的完美工作流閉環。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ppbpjeSZHcs_404.jpg" /></p><h2>進階彩色紋理與強大的幾何修復功能</h2><p>針對高階創客與專業人士，拓竹 S1 支援<strong>特徵拼接、標記點拼接、AI 彩色圖像增強與真實紋理貼圖</strong>。在網格後製階段，軟體內建了<strong>自動補洞、網格細化/簡化、快速尺寸測量</strong>甚至手動<strong>數位雕刻修形</strong>等功能。作者最後使用彈性 TPU 材質實體列印出剛掃描完成的寵物玩具，驗證了無論是小巧細緻的雕像、複雜工件，或是分段拼接的汽車大件，S1 都能游刃有餘地勝任，持續貫徹拓竹降低創客創作門檻的核心理念。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ppbpjeSZHcs">https://www.youtube.com/watch?v=ppbpjeSZHcs</a></p><p>扫描打印闭环了 拓竹S1 3D扫描仪 拓竹式体验</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/ppbpjeSZHcs/hqdefault.jpg"/>
+      <pubDate>2026-11-26T14:15:21.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[拓竹P3C 让更多人体验拓竹多头闪切系统的3D打印机]]></title>
+      <link>https://www.youtube.com/watch?v=ps3Ssq5-2do</link>
+      <itunes:title><![CDATA[拓竹P3C 让更多人体验拓竹多头闪切系统的3D打印机]]></itunes:title>
+      <itunes:author><![CDATA[老张是大佬]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ps3Ssq5-2do/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ps3Ssq5-2do">https://www.youtube.com/watch?v=ps3Ssq5-2do</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解拓竹 P3C 與旗艦機種的差異，掌握其如何以親民價格提供強悍的多頭閃切系統。</li><li>見證多色列印技術的重大突破，了解 7 頭切換如何將列印時間縮短數倍並達到幾近於零的耗材衝刷。</li><li>探索 TPU、PLA-CF 與夜光等多材料複合列印的極限表現，啟發日常創作與實用工具製作的靈感。</li></ul><hr /><h1>摘要</h1><h2>高性價比的多頭閃切系統全新登場</h2><p>作者指出拓竹推出的 <strong>P3C</strong> 是今年極具震撼力的性價比機型，旨在讓更多玩家體驗多頭閃切系統。與高階旗艦相比，P3C 將系統精簡為 <strong>7 頭閃切</strong>，標配 5 個 0.4mm 噴頭以支援 <strong>CMYKW</strong> 多色疊色列印，並保留兩個擴充槽位供使用者自由選配支撐料、TPU 或平面加工套件。在硬體設計上，機身配備 256x256x260 mm 的成型空間與可變線徑擠出機，搭配整合式的 <strong>AMS 3P</strong> 自動供料系統，不僅提供直通料道，更支援高達 75 度的邊烘邊印功能，大幅降低軟質線材的列印難度。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ps3Ssq5-2do_76.jpg" /></p><h2>極速列印與幾近於零的廢料革新</h2><p>在運動性能方面，P3C 工具頭的移動速度可達 <strong>1400 mm/s</strong>，加速度達 <strong>25000 mm/s²</strong>，換頭僅需約 6 秒。作者透過測試經典的四色小船，實測 P3C 僅耗時 <strong>2 小時 08 分鐘</strong>，遠快於前代機種的 14 小時 50 分鐘，且徹底擺脫了傳統多色列印產生的大量衝刷廢料。在挑戰每層都需要頻繁換色的「奪命小船」時，P3C 憑藉工具頭預先加熱的精準算法，實現了換頭幾乎<strong>零衝刷</strong>的驚人表現，解決了過去多色模型需要反覆進退料與吐出大量廢料的痛點。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ps3Ssq5-2do_258.jpg" /></p><h2>複合材質挑戰與多色列印新日常</h2><p>除了多色表現，作者進一步展現了 P3C 處理多元材質的實用價值。作者先後製作了結合剛性卡扣與 <strong>TPU 75A</strong> 的彈性皮帶、咖啡工具減震底座，並利用 CMYKW 混色疊印出斑斕逼真的彩色模型。在極限測試中，P3C 更成功混印了 <strong>PLA-CF</strong>、<strong>ABS</strong>、TPU 與 0.2mm 精細噴頭等多種複合材料，甚至輕鬆完成夜光材料與大批量滿盤列印。作者總結，P3C 讓多色與多材質列印徹底成為標準配備，強大的效率與成熟的體驗讓使用者一旦習慣便再也回不去單色列印時代。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ps3Ssq5-2do">https://www.youtube.com/watch?v=ps3Ssq5-2do</a></p><p>拓竹P3C 让更多人体验拓竹多头闪切系统的3D打印机#拓竹P3C#3D打印机#拓竹</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ps3Ssq5-2do/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ps3Ssq5-2do">https://www.youtube.com/watch?v=ps3Ssq5-2do</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解拓竹 P3C 與旗艦機種的差異，掌握其如何以親民價格提供強悍的多頭閃切系統。</li><li>見證多色列印技術的重大突破，了解 7 頭切換如何將列印時間縮短數倍並達到幾近於零的耗材衝刷。</li><li>探索 TPU、PLA-CF 與夜光等多材料複合列印的極限表現，啟發日常創作與實用工具製作的靈感。</li></ul><hr /><h1>摘要</h1><h2>高性價比的多頭閃切系統全新登場</h2><p>作者指出拓竹推出的 <strong>P3C</strong> 是今年極具震撼力的性價比機型，旨在讓更多玩家體驗多頭閃切系統。與高階旗艦相比，P3C 將系統精簡為 <strong>7 頭閃切</strong>，標配 5 個 0.4mm 噴頭以支援 <strong>CMYKW</strong> 多色疊色列印，並保留兩個擴充槽位供使用者自由選配支撐料、TPU 或平面加工套件。在硬體設計上，機身配備 256x256x260 mm 的成型空間與可變線徑擠出機，搭配整合式的 <strong>AMS 3P</strong> 自動供料系統，不僅提供直通料道，更支援高達 75 度的邊烘邊印功能，大幅降低軟質線材的列印難度。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ps3Ssq5-2do_76.jpg" /></p><h2>極速列印與幾近於零的廢料革新</h2><p>在運動性能方面，P3C 工具頭的移動速度可達 <strong>1400 mm/s</strong>，加速度達 <strong>25000 mm/s²</strong>，換頭僅需約 6 秒。作者透過測試經典的四色小船，實測 P3C 僅耗時 <strong>2 小時 08 分鐘</strong>，遠快於前代機種的 14 小時 50 分鐘，且徹底擺脫了傳統多色列印產生的大量衝刷廢料。在挑戰每層都需要頻繁換色的「奪命小船」時，P3C 憑藉工具頭預先加熱的精準算法，實現了換頭幾乎<strong>零衝刷</strong>的驚人表現，解決了過去多色模型需要反覆進退料與吐出大量廢料的痛點。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ps3Ssq5-2do_258.jpg" /></p><h2>複合材質挑戰與多色列印新日常</h2><p>除了多色表現，作者進一步展現了 P3C 處理多元材質的實用價值。作者先後製作了結合剛性卡扣與 <strong>TPU 75A</strong> 的彈性皮帶、咖啡工具減震底座，並利用 CMYKW 混色疊印出斑斕逼真的彩色模型。在極限測試中，P3C 更成功混印了 <strong>PLA-CF</strong>、<strong>ABS</strong>、TPU 與 0.2mm 精細噴頭等多種複合材料，甚至輕鬆完成夜光材料與大批量滿盤列印。作者總結，P3C 讓多色與多材質列印徹底成為標準配備，強大的效率與成熟的體驗讓使用者一旦習慣便再也回不去單色列印時代。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ps3Ssq5-2do">https://www.youtube.com/watch?v=ps3Ssq5-2do</a></p><p>拓竹P3C 让更多人体验拓竹多头闪切系统的3D打印机#拓竹P3C#3D打印机#拓竹</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ps3Ssq5-2do/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ps3Ssq5-2do">https://www.youtube.com/watch?v=ps3Ssq5-2do</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解拓竹 P3C 與旗艦機種的差異，掌握其如何以親民價格提供強悍的多頭閃切系統。</li><li>見證多色列印技術的重大突破，了解 7 頭切換如何將列印時間縮短數倍並達到幾近於零的耗材衝刷。</li><li>探索 TPU、PLA-CF 與夜光等多材料複合列印的極限表現，啟發日常創作與實用工具製作的靈感。</li></ul><hr /><h1>摘要</h1><h2>高性價比的多頭閃切系統全新登場</h2><p>作者指出拓竹推出的 <strong>P3C</strong> 是今年極具震撼力的性價比機型，旨在讓更多玩家體驗多頭閃切系統。與高階旗艦相比，P3C 將系統精簡為 <strong>7 頭閃切</strong>，標配 5 個 0.4mm 噴頭以支援 <strong>CMYKW</strong> 多色疊色列印，並保留兩個擴充槽位供使用者自由選配支撐料、TPU 或平面加工套件。在硬體設計上，機身配備 256x256x260 mm 的成型空間與可變線徑擠出機，搭配整合式的 <strong>AMS 3P</strong> 自動供料系統，不僅提供直通料道，更支援高達 75 度的邊烘邊印功能，大幅降低軟質線材的列印難度。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ps3Ssq5-2do_76.jpg" /></p><h2>極速列印與幾近於零的廢料革新</h2><p>在運動性能方面，P3C 工具頭的移動速度可達 <strong>1400 mm/s</strong>，加速度達 <strong>25000 mm/s²</strong>，換頭僅需約 6 秒。作者透過測試經典的四色小船，實測 P3C 僅耗時 <strong>2 小時 08 分鐘</strong>，遠快於前代機種的 14 小時 50 分鐘，且徹底擺脫了傳統多色列印產生的大量衝刷廢料。在挑戰每層都需要頻繁換色的「奪命小船」時，P3C 憑藉工具頭預先加熱的精準算法，實現了換頭幾乎<strong>零衝刷</strong>的驚人表現，解決了過去多色模型需要反覆進退料與吐出大量廢料的痛點。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ps3Ssq5-2do_258.jpg" /></p><h2>複合材質挑戰與多色列印新日常</h2><p>除了多色表現，作者進一步展現了 P3C 處理多元材質的實用價值。作者先後製作了結合剛性卡扣與 <strong>TPU 75A</strong> 的彈性皮帶、咖啡工具減震底座，並利用 CMYKW 混色疊印出斑斕逼真的彩色模型。在極限測試中，P3C 更成功混印了 <strong>PLA-CF</strong>、<strong>ABS</strong>、TPU 與 0.2mm 精細噴頭等多種複合材料，甚至輕鬆完成夜光材料與大批量滿盤列印。作者總結，P3C 讓多色與多材質列印徹底成為標準配備，強大的效率與成熟的體驗讓使用者一旦習慣便再也回不去單色列印時代。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ps3Ssq5-2do">https://www.youtube.com/watch?v=ps3Ssq5-2do</a></p><p>拓竹P3C 让更多人体验拓竹多头闪切系统的3D打印机#拓竹P3C#3D打印机#拓竹</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/ps3Ssq5-2do/hqdefault.jpg"/>
+      <pubDate>2026-11-25T10:30:06.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[这几百块钱的MOTO小折叠 你别说还真别说 捡垃圾]]></title>
+      <link>https://www.youtube.com/watch?v=ERdDuFK3pZA</link>
+      <itunes:title><![CDATA[这几百块钱的MOTO小折叠 你别说还真别说 捡垃圾]]></itunes:title>
+      <itunes:author><![CDATA[老张是大佬]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ERdDuFK3pZA/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ERdDuFK3pZA">https://www.youtube.com/watch?v=ERdDuFK3pZA</a></p><h1>值得閱讀的理由</h1><ul><li>發掘高性價比的二手摺疊手機撿漏選擇，僅需幾百元人民幣即可體驗旗艦級晶片性能。</li><li>全面解析 Motorola Razr 2022 的外觀做工、螢幕素質以及與三星摺疊機的對比差異。</li><li>探索全功能 Type-C 視訊輸出與 Ready For 系統的強大擴充玩法，讓手機能輕鬆變身大平板或迷你電腦。</li></ul><hr /><h1>摘要</h1><h2>百元級二手摺疊神機：Motorola Razr 2022 亮相</h2><p>作者指出，在摺疊螢幕手機話題熱度持續高漲的情況下，除了熱門的三星機型，市場上還有一款極具性價比的神機——<strong>Motorola Razr 2022</strong>。這款手機搭載台積電代工的<strong>高通驍龍 8+ Gen 1</strong>處理器，擺脫了過去的發熱問題，二手 8+256GB 國行版本僅需約 <strong>650 元</strong>即可入手；甚至內螢幕損壞但支援視訊輸出的 12+512GB 頂配版本只要 <strong>389 元</strong>。作者進行開箱後發現，雖然鉸鏈部分有明顯磨損掉漆且外觀較為粗獷寬大，不如三星精緻，但考慮到極為低廉的價格，依然相當具有吸引力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ERdDuFK3pZA_107.jpg" /></p><h2>螢幕水準、外螢幕應用與懸停拍照功能</h2><p>這款國行版本的 Razr 2022 具備<strong>全功能 NFC</strong>，支援門禁卡、大眾運輸與支付功能。作者實測開啟內螢幕後，讚賞其螢幕素質極高，具備大 R 角設計、護眼模式與防頻閃功能，並支援<strong>120Hz 高刷新率</strong>與動態調節，整體操作十分流暢乾淨。外螢幕尺寸為 <strong>2.75 吋</strong>，支援闔蓋後繼續操作應用程式，還能利用主鏡頭進行高畫質自拍。此外，手機鉸鏈支援<strong>多角度懸停</strong>，摺疊至特定角度時介面會自適應縮放，方便立在桌面上拍照或錄影。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ERdDuFK3pZA_213.jpg" /></p><h2>強大的 Ready For 投螢幕生態：手機秒變電腦與大平板</h2><p>Razr 2022 最令作者驚艷的亮點在於其支援<strong>全功能 Type-C 一線連接</strong>視訊輸出。即使內螢幕損壞，只要外接可觸控的便攜螢幕，就能直接透過內建的 <strong>Ready For</strong> 系統進行多種模式切換，包括<strong>電腦模式、電視、視訊聊天、遊戲以及顯示鏡像</strong>。在電腦模式下，手機端螢幕全黑省電，外接螢幕則呈現完整的大螢幕桌面環境，能自由開啟瀏覽器或 Office 文書軟體，自由度甚至不輸三星 DeX；搭配電視模式更能大螢幕刷短影音，作者認為這款手機能以極低成本魔改成強大的外接遊戲機或大平板，是撿垃圾與折騰愛好者的絕佳首選。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ERdDuFK3pZA">https://www.youtube.com/watch?v=ERdDuFK3pZA</a></p><p>这几百块钱的MOTO小折叠 你别说还真别说 捡垃圾</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ERdDuFK3pZA/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ERdDuFK3pZA">https://www.youtube.com/watch?v=ERdDuFK3pZA</a></p><h1>值得閱讀的理由</h1><ul><li>發掘高性價比的二手摺疊手機撿漏選擇，僅需幾百元人民幣即可體驗旗艦級晶片性能。</li><li>全面解析 Motorola Razr 2022 的外觀做工、螢幕素質以及與三星摺疊機的對比差異。</li><li>探索全功能 Type-C 視訊輸出與 Ready For 系統的強大擴充玩法，讓手機能輕鬆變身大平板或迷你電腦。</li></ul><hr /><h1>摘要</h1><h2>百元級二手摺疊神機：Motorola Razr 2022 亮相</h2><p>作者指出，在摺疊螢幕手機話題熱度持續高漲的情況下，除了熱門的三星機型，市場上還有一款極具性價比的神機——<strong>Motorola Razr 2022</strong>。這款手機搭載台積電代工的<strong>高通驍龍 8+ Gen 1</strong>處理器，擺脫了過去的發熱問題，二手 8+256GB 國行版本僅需約 <strong>650 元</strong>即可入手；甚至內螢幕損壞但支援視訊輸出的 12+512GB 頂配版本只要 <strong>389 元</strong>。作者進行開箱後發現，雖然鉸鏈部分有明顯磨損掉漆且外觀較為粗獷寬大，不如三星精緻，但考慮到極為低廉的價格，依然相當具有吸引力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ERdDuFK3pZA_107.jpg" /></p><h2>螢幕水準、外螢幕應用與懸停拍照功能</h2><p>這款國行版本的 Razr 2022 具備<strong>全功能 NFC</strong>，支援門禁卡、大眾運輸與支付功能。作者實測開啟內螢幕後，讚賞其螢幕素質極高，具備大 R 角設計、護眼模式與防頻閃功能，並支援<strong>120Hz 高刷新率</strong>與動態調節，整體操作十分流暢乾淨。外螢幕尺寸為 <strong>2.75 吋</strong>，支援闔蓋後繼續操作應用程式，還能利用主鏡頭進行高畫質自拍。此外，手機鉸鏈支援<strong>多角度懸停</strong>，摺疊至特定角度時介面會自適應縮放，方便立在桌面上拍照或錄影。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ERdDuFK3pZA_213.jpg" /></p><h2>強大的 Ready For 投螢幕生態：手機秒變電腦與大平板</h2><p>Razr 2022 最令作者驚艷的亮點在於其支援<strong>全功能 Type-C 一線連接</strong>視訊輸出。即使內螢幕損壞，只要外接可觸控的便攜螢幕，就能直接透過內建的 <strong>Ready For</strong> 系統進行多種模式切換，包括<strong>電腦模式、電視、視訊聊天、遊戲以及顯示鏡像</strong>。在電腦模式下，手機端螢幕全黑省電，外接螢幕則呈現完整的大螢幕桌面環境，能自由開啟瀏覽器或 Office 文書軟體，自由度甚至不輸三星 DeX；搭配電視模式更能大螢幕刷短影音，作者認為這款手機能以極低成本魔改成強大的外接遊戲機或大平板，是撿垃圾與折騰愛好者的絕佳首選。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ERdDuFK3pZA">https://www.youtube.com/watch?v=ERdDuFK3pZA</a></p><p>这几百块钱的MOTO小折叠 你别说还真别说 捡垃圾</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ERdDuFK3pZA/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ERdDuFK3pZA">https://www.youtube.com/watch?v=ERdDuFK3pZA</a></p><h1>值得閱讀的理由</h1><ul><li>發掘高性價比的二手摺疊手機撿漏選擇，僅需幾百元人民幣即可體驗旗艦級晶片性能。</li><li>全面解析 Motorola Razr 2022 的外觀做工、螢幕素質以及與三星摺疊機的對比差異。</li><li>探索全功能 Type-C 視訊輸出與 Ready For 系統的強大擴充玩法，讓手機能輕鬆變身大平板或迷你電腦。</li></ul><hr /><h1>摘要</h1><h2>百元級二手摺疊神機：Motorola Razr 2022 亮相</h2><p>作者指出，在摺疊螢幕手機話題熱度持續高漲的情況下，除了熱門的三星機型，市場上還有一款極具性價比的神機——<strong>Motorola Razr 2022</strong>。這款手機搭載台積電代工的<strong>高通驍龍 8+ Gen 1</strong>處理器，擺脫了過去的發熱問題，二手 8+256GB 國行版本僅需約 <strong>650 元</strong>即可入手；甚至內螢幕損壞但支援視訊輸出的 12+512GB 頂配版本只要 <strong>389 元</strong>。作者進行開箱後發現，雖然鉸鏈部分有明顯磨損掉漆且外觀較為粗獷寬大，不如三星精緻，但考慮到極為低廉的價格，依然相當具有吸引力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ERdDuFK3pZA_107.jpg" /></p><h2>螢幕水準、外螢幕應用與懸停拍照功能</h2><p>這款國行版本的 Razr 2022 具備<strong>全功能 NFC</strong>，支援門禁卡、大眾運輸與支付功能。作者實測開啟內螢幕後，讚賞其螢幕素質極高，具備大 R 角設計、護眼模式與防頻閃功能，並支援<strong>120Hz 高刷新率</strong>與動態調節，整體操作十分流暢乾淨。外螢幕尺寸為 <strong>2.75 吋</strong>，支援闔蓋後繼續操作應用程式，還能利用主鏡頭進行高畫質自拍。此外，手機鉸鏈支援<strong>多角度懸停</strong>，摺疊至特定角度時介面會自適應縮放，方便立在桌面上拍照或錄影。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/ERdDuFK3pZA_213.jpg" /></p><h2>強大的 Ready For 投螢幕生態：手機秒變電腦與大平板</h2><p>Razr 2022 最令作者驚艷的亮點在於其支援<strong>全功能 Type-C 一線連接</strong>視訊輸出。即使內螢幕損壞，只要外接可觸控的便攜螢幕，就能直接透過內建的 <strong>Ready For</strong> 系統進行多種模式切換，包括<strong>電腦模式、電視、視訊聊天、遊戲以及顯示鏡像</strong>。在電腦模式下，手機端螢幕全黑省電，外接螢幕則呈現完整的大螢幕桌面環境，能自由開啟瀏覽器或 Office 文書軟體，自由度甚至不輸三星 DeX；搭配電視模式更能大螢幕刷短影音，作者認為這款手機能以極低成本魔改成強大的外接遊戲機或大平板，是撿垃圾與折騰愛好者的絕佳首選。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ERdDuFK3pZA">https://www.youtube.com/watch?v=ERdDuFK3pZA</a></p><p>这几百块钱的MOTO小折叠 你别说还真别说 捡垃圾</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/ERdDuFK3pZA/hqdefault.jpg"/>
+      <pubDate>2026-11-24T11:57:23.000Z</pubDate>
+    </item></channel>
+</rss>
