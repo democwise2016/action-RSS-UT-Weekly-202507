@@ -1,0 +1,129 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:media="http://www.rssboard.org/media-rss" version="2.0">
+  <channel>
+    <title><![CDATA[老张是大佬 裝 電腦[YT+]]]></title>
+    <link>http://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</link>
+    <image>
+      <url>https://yt3.ggpht.com/ytc/AIdro_lLFI1pwSj-Pn9k67nIIUJHwZRvxp_V7mdkfsv6bmNL=s88-c-k-c0x00ffffff-no-rj</url>
+      <title>老张是大佬 裝 電腦[YT+]</title>
+      <link>http://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</link>
+    </image>
+    <language>en-us</language>
+    <atom:link href="https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A" rel="self" type="application/rss+xml"/>
+    <copyright><![CDATA[老张是大佬 裝 電腦[YT+]]]></copyright>
+    <itunes:author><![CDATA[老张是大佬 裝 電腦[YT+]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[
+      我是老张，大家好<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</a>
+      ]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[
+      我是老张，大家好<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UC4p6VCir9d3dkJUu89c0m9A</a>
+      ]]>
+    </description>
+    <itunes:owner>
+      <itunes:name><![CDATA[老张是大佬 裝 電腦[YT+]]]></itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://yt3.ggpht.com/ytc/AIdro_lLFI1pwSj-Pn9k67nIIUJHwZRvxp_V7mdkfsv6bmNL=s88-c-k-c0x00ffffff-no-rj"/>
+<item>
+      <title><![CDATA[两位数的LG小主机却是一光一电双千兆网卡+J4105 捡垃圾]]></title>
+      <link>https://www.youtube.com/watch?v=Z28DxMT3HoU</link>
+      <itunes:title><![CDATA[两位数的LG小主机却是一光一电双千兆网卡+J4105 捡垃圾]]></itunes:title>
+      <itunes:author><![CDATA[老张是大佬]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/Z28DxMT3HoU/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=Z28DxMT3HoU">https://www.youtube.com/watch?v=Z28DxMT3HoU</a></p><h1>值得閱讀的理由</h1><ul><li>發掘極致性價比的撿漏硬體：僅以雙位數人民幣入手搭載 <strong>Intel J4105</strong> 處理器的 LG 迷你小主機，具備極高的實用與把玩價值。</li><li>獨特的光電雙千兆網口配置：內建一個常規千兆電口與一個 <strong>SFP 光口</strong>，可直插貓棒取代傳統光貓，是打造精巧軟路由的理想神機。</li><li>兼具低功耗與無風扇靜音設計：整機支援 <strong>Type-C PD 供電</strong>與被動散熱，功耗低至 7.5W，支援飛牛私有雲（fnOS）影音硬解與智慧人臉辨識。</li></ul><hr /><h1>摘要</h1><h2>撿漏超低價 LG 迷你小主機</h2><p>作者透過內部管道得知有一批 LG 精簡型電腦流入二手市場，單台售價僅需 <strong>69 元人民幣</strong>，便毫不猶豫一次收購了 20 台。這台小主機並非採用過時的低階處理器，而是搭載了四核心四執行緒的 <strong>Intel J4105</strong> 處理器，內建 <strong>Intel UHD 600</strong> 核心顯示卡。機身附帶立式底座，造型小巧酷似 NUC，外觀為全塑料材質，十分輕便實用。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_42.jpg" /></p><h2>罕見的一光一電雙網卡與豐富擴充介面</h2><p>作者指出這台小主機最引人注目的特點，在於它同時具備一個常規 RJ45 網路孔與一個 <strong>SFP 光口模組</strong>，實現了市場罕見的<strong>一光一電雙網卡</strong>架構。外部介面部分，配備了兩組 DP 連接埠、<strong>Type-C 接口</strong>、四個 USB 3.0 以及前置耳麥孔。內部拆解後則可見雙通道 DDR4 筆記型記憶體插槽、無線網卡插槽，以及一個支援 2280 規格的 <strong>M.2 SATA</strong> 固態硬碟插槽，供電更相容標準 12V 直流變壓器。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_161.jpg" /></p><h2>飛牛私有雲系統與影音硬解實測</h2><p>作者將機器安裝上記憶體與硬碟後進行系統實測，確認內部兩張網卡均為 <strong>Realtek 8111</strong> 晶片且運作正常。在飛牛私有雲（fnOS）環境下，<strong>Intel J4105</strong> 順利辨識，其 UHD 600 核顯成功開啟 <strong>QSV 硬體解碼</strong>播放 4K 藍光影片，整機功耗僅約 15W。此外，在進行相簿 AI 智慧識別與人臉辨識時，GPU 硬體加速表現極為出色，進度飛快且系統調校流暢。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_253.jpg" /></p><h2>軟路由實裝與全功能 Type-C 驚喜</h2><p>在網路路由應用方面，作者將 <strong>SFP 光口</strong>直接插上諾基亞貓棒代替入戶光纖數據機，將電口作 LAN 埠使用，成功運行愛快軟路由系統，兩張網卡皆免驅動隨插即用，待機功耗僅僅 <strong>7.5W</strong>。最後作者更驚喜發現，該機器的 <strong>Type-C 介面支援 PD 供電</strong>開機，加上機身內部採用無風扇的<strong>巨大被動散熱片</strong>設計，徹底省去外接專用變壓器與噪音困擾，堪稱一台完美的靜音全能小主機。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=Z28DxMT3HoU">https://www.youtube.com/watch?v=Z28DxMT3HoU</a></p><p>两位数的LG小主机却是一光一电双千兆网卡+J4105 捡垃圾</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/Z28DxMT3HoU/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=Z28DxMT3HoU">https://www.youtube.com/watch?v=Z28DxMT3HoU</a></p><h1>值得閱讀的理由</h1><ul><li>發掘極致性價比的撿漏硬體：僅以雙位數人民幣入手搭載 <strong>Intel J4105</strong> 處理器的 LG 迷你小主機，具備極高的實用與把玩價值。</li><li>獨特的光電雙千兆網口配置：內建一個常規千兆電口與一個 <strong>SFP 光口</strong>，可直插貓棒取代傳統光貓，是打造精巧軟路由的理想神機。</li><li>兼具低功耗與無風扇靜音設計：整機支援 <strong>Type-C PD 供電</strong>與被動散熱，功耗低至 7.5W，支援飛牛私有雲（fnOS）影音硬解與智慧人臉辨識。</li></ul><hr /><h1>摘要</h1><h2>撿漏超低價 LG 迷你小主機</h2><p>作者透過內部管道得知有一批 LG 精簡型電腦流入二手市場，單台售價僅需 <strong>69 元人民幣</strong>，便毫不猶豫一次收購了 20 台。這台小主機並非採用過時的低階處理器，而是搭載了四核心四執行緒的 <strong>Intel J4105</strong> 處理器，內建 <strong>Intel UHD 600</strong> 核心顯示卡。機身附帶立式底座，造型小巧酷似 NUC，外觀為全塑料材質，十分輕便實用。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_42.jpg" /></p><h2>罕見的一光一電雙網卡與豐富擴充介面</h2><p>作者指出這台小主機最引人注目的特點，在於它同時具備一個常規 RJ45 網路孔與一個 <strong>SFP 光口模組</strong>，實現了市場罕見的<strong>一光一電雙網卡</strong>架構。外部介面部分，配備了兩組 DP 連接埠、<strong>Type-C 接口</strong>、四個 USB 3.0 以及前置耳麥孔。內部拆解後則可見雙通道 DDR4 筆記型記憶體插槽、無線網卡插槽，以及一個支援 2280 規格的 <strong>M.2 SATA</strong> 固態硬碟插槽，供電更相容標準 12V 直流變壓器。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_161.jpg" /></p><h2>飛牛私有雲系統與影音硬解實測</h2><p>作者將機器安裝上記憶體與硬碟後進行系統實測，確認內部兩張網卡均為 <strong>Realtek 8111</strong> 晶片且運作正常。在飛牛私有雲（fnOS）環境下，<strong>Intel J4105</strong> 順利辨識，其 UHD 600 核顯成功開啟 <strong>QSV 硬體解碼</strong>播放 4K 藍光影片，整機功耗僅約 15W。此外，在進行相簿 AI 智慧識別與人臉辨識時，GPU 硬體加速表現極為出色，進度飛快且系統調校流暢。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_253.jpg" /></p><h2>軟路由實裝與全功能 Type-C 驚喜</h2><p>在網路路由應用方面，作者將 <strong>SFP 光口</strong>直接插上諾基亞貓棒代替入戶光纖數據機，將電口作 LAN 埠使用，成功運行愛快軟路由系統，兩張網卡皆免驅動隨插即用，待機功耗僅僅 <strong>7.5W</strong>。最後作者更驚喜發現，該機器的 <strong>Type-C 介面支援 PD 供電</strong>開機，加上機身內部採用無風扇的<strong>巨大被動散熱片</strong>設計，徹底省去外接專用變壓器與噪音困擾，堪稱一台完美的靜音全能小主機。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=Z28DxMT3HoU">https://www.youtube.com/watch?v=Z28DxMT3HoU</a></p><p>两位数的LG小主机却是一光一电双千兆网卡+J4105 捡垃圾</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/Z28DxMT3HoU/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=Z28DxMT3HoU">https://www.youtube.com/watch?v=Z28DxMT3HoU</a></p><h1>值得閱讀的理由</h1><ul><li>發掘極致性價比的撿漏硬體：僅以雙位數人民幣入手搭載 <strong>Intel J4105</strong> 處理器的 LG 迷你小主機，具備極高的實用與把玩價值。</li><li>獨特的光電雙千兆網口配置：內建一個常規千兆電口與一個 <strong>SFP 光口</strong>，可直插貓棒取代傳統光貓，是打造精巧軟路由的理想神機。</li><li>兼具低功耗與無風扇靜音設計：整機支援 <strong>Type-C PD 供電</strong>與被動散熱，功耗低至 7.5W，支援飛牛私有雲（fnOS）影音硬解與智慧人臉辨識。</li></ul><hr /><h1>摘要</h1><h2>撿漏超低價 LG 迷你小主機</h2><p>作者透過內部管道得知有一批 LG 精簡型電腦流入二手市場，單台售價僅需 <strong>69 元人民幣</strong>，便毫不猶豫一次收購了 20 台。這台小主機並非採用過時的低階處理器，而是搭載了四核心四執行緒的 <strong>Intel J4105</strong> 處理器，內建 <strong>Intel UHD 600</strong> 核心顯示卡。機身附帶立式底座，造型小巧酷似 NUC，外觀為全塑料材質，十分輕便實用。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_42.jpg" /></p><h2>罕見的一光一電雙網卡與豐富擴充介面</h2><p>作者指出這台小主機最引人注目的特點，在於它同時具備一個常規 RJ45 網路孔與一個 <strong>SFP 光口模組</strong>，實現了市場罕見的<strong>一光一電雙網卡</strong>架構。外部介面部分，配備了兩組 DP 連接埠、<strong>Type-C 接口</strong>、四個 USB 3.0 以及前置耳麥孔。內部拆解後則可見雙通道 DDR4 筆記型記憶體插槽、無線網卡插槽，以及一個支援 2280 規格的 <strong>M.2 SATA</strong> 固態硬碟插槽，供電更相容標準 12V 直流變壓器。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_161.jpg" /></p><h2>飛牛私有雲系統與影音硬解實測</h2><p>作者將機器安裝上記憶體與硬碟後進行系統實測，確認內部兩張網卡均為 <strong>Realtek 8111</strong> 晶片且運作正常。在飛牛私有雲（fnOS）環境下，<strong>Intel J4105</strong> 順利辨識，其 UHD 600 核顯成功開啟 <strong>QSV 硬體解碼</strong>播放 4K 藍光影片，整機功耗僅約 15W。此外，在進行相簿 AI 智慧識別與人臉辨識時，GPU 硬體加速表現極為出色，進度飛快且系統調校流暢。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/Z28DxMT3HoU_253.jpg" /></p><h2>軟路由實裝與全功能 Type-C 驚喜</h2><p>在網路路由應用方面，作者將 <strong>SFP 光口</strong>直接插上諾基亞貓棒代替入戶光纖數據機，將電口作 LAN 埠使用，成功運行愛快軟路由系統，兩張網卡皆免驅動隨插即用，待機功耗僅僅 <strong>7.5W</strong>。最後作者更驚喜發現，該機器的 <strong>Type-C 介面支援 PD 供電</strong>開機，加上機身內部採用無風扇的<strong>巨大被動散熱片</strong>設計，徹底省去外接專用變壓器與噪音困擾，堪稱一台完美的靜音全能小主機。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=Z28DxMT3HoU">https://www.youtube.com/watch?v=Z28DxMT3HoU</a></p><p>两位数的LG小主机却是一光一电双千兆网卡+J4105 捡垃圾</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/Z28DxMT3HoU/hqdefault.jpg"/>
+      <pubDate>2026-12-17T04:30:34.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[4伸缩线200W倍思飓风8号桌面充 还支持小米90W超级快充]]></title>
+      <link>https://www.youtube.com/watch?v=CXP1v--0cs4</link>
+      <itunes:title><![CDATA[4伸缩线200W倍思飓风8号桌面充 还支持小米90W超级快充]]></itunes:title>
+      <itunes:author><![CDATA[老张是大佬]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/CXP1v--0cs4/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=CXP1v--0cs4">https://www.youtube.com/watch?v=CXP1v--0cs4</a></p><h1>值得閱讀的理由</h1><ul><li>深入瞭解首款內建四條伸縮編織線的200W桌面充電站，有效告別繁雜線材，大幅節省桌面空間。</li><li>掌握兼具PD 140W高功率與小米私有90W快充協議的強大相容性，輕鬆滿足多旗艦設備同時滿血充電的需求。</li><li>一窺結合智慧彩螢幕、藍牙APP自由調控功率以及主動散熱風扇的極致溫控表現與實測數據。</li></ul><hr /><h1>摘要</h1><h2>立式省空間設計與四條伸縮線創新收納</h2><p>作者為大家開箱<strong>倍思颶風8號桌面充電站</strong>，其採用獨特的<strong>立式擺放設計</strong>，相較於一般平躺式的充電站能大幅減少桌面佔用面積，底部更配備可重複黏貼的奈米膠以保持穩固。機身最大的亮點在於直接內建了<strong>四條編織伸縮線</strong>（三條0.8米與一條1.2米），並配備一個USB-A與一個USB-C外接孔，構成強大的<strong>六口輸出系統</strong>，一拉即出、放手自動收回且支援磁吸固定，讓桌面徹底告別線材凌亂。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_99.jpg" /></p><h2>智慧顯示螢幕與APP深度聯動體驗</h2><p>該充電站具備高解析度的<strong>智顯螢幕</strong>與<strong>主動散熱風扇</strong>，可即時呈現各接口的輸出功率、設備發熱溫度與充電日誌。透過<strong>專屬手機APP</strong>以藍牙連線，作者展示了如何自訂每個接口的功率分配、自定義待機桌布與螢幕保護動畫，還能調節散熱風扇檔位。充電器更內建<strong>智慧斷電技術</strong>，可在裝置充飽電一段時間後直接於充電頭端斷開供電，兼具安全性與客製化可玩性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_253.jpg" /></p><h2>滿血快充協議支援與小米私有90W快充</h2><p>在充電協議方面，該設備支援總功率高達<strong>200W</strong>，其中C1與C2孔均支援<strong>PD 3.2 140W</strong>滿血輸出，能輕鬆推動MacBook Pro高速運作，並廣泛相容AVS、PPS、QC5與UFCS等協議。令人驚艷的是，它還特別支援了<strong>小米私有協議90W超級快充</strong>，實測能直接觸發小數點秒充動畫；同時充兩台筆記型電腦時亦能提供穩定的超大功率輸出。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_343.jpg" /></p><h2>主動溫控散熱與高負載極限實測</h2><p>為了考驗其散熱能力，作者實測進行雙筆記型電腦高負載充電烤機，在總功率接近滿載並持續運行將近<strong>40分鐘</strong>的極限狀態下，受惠於內建<strong>溫控進出風散熱風扇</strong>的持續運作，機身表面溫度始終壓制在<strong>50度左右</strong>，且風扇噪音遠低於筆電本身的運轉聲。作者總結倍思颶風8號兼具極致優雅的收納與強悍效能，是一台能滿足整個桌面所有設備充電需求的旗艦產品。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=CXP1v--0cs4">https://www.youtube.com/watch?v=CXP1v--0cs4</a></p><p>4伸缩线200W倍思飓风8号桌面充 还支持小米90W超级快充</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/CXP1v--0cs4/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=CXP1v--0cs4">https://www.youtube.com/watch?v=CXP1v--0cs4</a></p><h1>值得閱讀的理由</h1><ul><li>深入瞭解首款內建四條伸縮編織線的200W桌面充電站，有效告別繁雜線材，大幅節省桌面空間。</li><li>掌握兼具PD 140W高功率與小米私有90W快充協議的強大相容性，輕鬆滿足多旗艦設備同時滿血充電的需求。</li><li>一窺結合智慧彩螢幕、藍牙APP自由調控功率以及主動散熱風扇的極致溫控表現與實測數據。</li></ul><hr /><h1>摘要</h1><h2>立式省空間設計與四條伸縮線創新收納</h2><p>作者為大家開箱<strong>倍思颶風8號桌面充電站</strong>，其採用獨特的<strong>立式擺放設計</strong>，相較於一般平躺式的充電站能大幅減少桌面佔用面積，底部更配備可重複黏貼的奈米膠以保持穩固。機身最大的亮點在於直接內建了<strong>四條編織伸縮線</strong>（三條0.8米與一條1.2米），並配備一個USB-A與一個USB-C外接孔，構成強大的<strong>六口輸出系統</strong>，一拉即出、放手自動收回且支援磁吸固定，讓桌面徹底告別線材凌亂。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_99.jpg" /></p><h2>智慧顯示螢幕與APP深度聯動體驗</h2><p>該充電站具備高解析度的<strong>智顯螢幕</strong>與<strong>主動散熱風扇</strong>，可即時呈現各接口的輸出功率、設備發熱溫度與充電日誌。透過<strong>專屬手機APP</strong>以藍牙連線，作者展示了如何自訂每個接口的功率分配、自定義待機桌布與螢幕保護動畫，還能調節散熱風扇檔位。充電器更內建<strong>智慧斷電技術</strong>，可在裝置充飽電一段時間後直接於充電頭端斷開供電，兼具安全性與客製化可玩性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_253.jpg" /></p><h2>滿血快充協議支援與小米私有90W快充</h2><p>在充電協議方面，該設備支援總功率高達<strong>200W</strong>，其中C1與C2孔均支援<strong>PD 3.2 140W</strong>滿血輸出，能輕鬆推動MacBook Pro高速運作，並廣泛相容AVS、PPS、QC5與UFCS等協議。令人驚艷的是，它還特別支援了<strong>小米私有協議90W超級快充</strong>，實測能直接觸發小數點秒充動畫；同時充兩台筆記型電腦時亦能提供穩定的超大功率輸出。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_343.jpg" /></p><h2>主動溫控散熱與高負載極限實測</h2><p>為了考驗其散熱能力，作者實測進行雙筆記型電腦高負載充電烤機，在總功率接近滿載並持續運行將近<strong>40分鐘</strong>的極限狀態下，受惠於內建<strong>溫控進出風散熱風扇</strong>的持續運作，機身表面溫度始終壓制在<strong>50度左右</strong>，且風扇噪音遠低於筆電本身的運轉聲。作者總結倍思颶風8號兼具極致優雅的收納與強悍效能，是一台能滿足整個桌面所有設備充電需求的旗艦產品。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=CXP1v--0cs4">https://www.youtube.com/watch?v=CXP1v--0cs4</a></p><p>4伸缩线200W倍思飓风8号桌面充 还支持小米90W超级快充</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/CXP1v--0cs4/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=CXP1v--0cs4">https://www.youtube.com/watch?v=CXP1v--0cs4</a></p><h1>值得閱讀的理由</h1><ul><li>深入瞭解首款內建四條伸縮編織線的200W桌面充電站，有效告別繁雜線材，大幅節省桌面空間。</li><li>掌握兼具PD 140W高功率與小米私有90W快充協議的強大相容性，輕鬆滿足多旗艦設備同時滿血充電的需求。</li><li>一窺結合智慧彩螢幕、藍牙APP自由調控功率以及主動散熱風扇的極致溫控表現與實測數據。</li></ul><hr /><h1>摘要</h1><h2>立式省空間設計與四條伸縮線創新收納</h2><p>作者為大家開箱<strong>倍思颶風8號桌面充電站</strong>，其採用獨特的<strong>立式擺放設計</strong>，相較於一般平躺式的充電站能大幅減少桌面佔用面積，底部更配備可重複黏貼的奈米膠以保持穩固。機身最大的亮點在於直接內建了<strong>四條編織伸縮線</strong>（三條0.8米與一條1.2米），並配備一個USB-A與一個USB-C外接孔，構成強大的<strong>六口輸出系統</strong>，一拉即出、放手自動收回且支援磁吸固定，讓桌面徹底告別線材凌亂。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_99.jpg" /></p><h2>智慧顯示螢幕與APP深度聯動體驗</h2><p>該充電站具備高解析度的<strong>智顯螢幕</strong>與<strong>主動散熱風扇</strong>，可即時呈現各接口的輸出功率、設備發熱溫度與充電日誌。透過<strong>專屬手機APP</strong>以藍牙連線，作者展示了如何自訂每個接口的功率分配、自定義待機桌布與螢幕保護動畫，還能調節散熱風扇檔位。充電器更內建<strong>智慧斷電技術</strong>，可在裝置充飽電一段時間後直接於充電頭端斷開供電，兼具安全性與客製化可玩性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_253.jpg" /></p><h2>滿血快充協議支援與小米私有90W快充</h2><p>在充電協議方面，該設備支援總功率高達<strong>200W</strong>，其中C1與C2孔均支援<strong>PD 3.2 140W</strong>滿血輸出，能輕鬆推動MacBook Pro高速運作，並廣泛相容AVS、PPS、QC5與UFCS等協議。令人驚艷的是，它還特別支援了<strong>小米私有協議90W超級快充</strong>，實測能直接觸發小數點秒充動畫；同時充兩台筆記型電腦時亦能提供穩定的超大功率輸出。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202507/file-cache/CXP1v--0cs4_343.jpg" /></p><h2>主動溫控散熱與高負載極限實測</h2><p>為了考驗其散熱能力，作者實測進行雙筆記型電腦高負載充電烤機，在總功率接近滿載並持續運行將近<strong>40分鐘</strong>的極限狀態下，受惠於內建<strong>溫控進出風散熱風扇</strong>的持續運作，機身表面溫度始終壓制在<strong>50度左右</strong>，且風扇噪音遠低於筆電本身的運轉聲。作者總結倍思颶風8號兼具極致優雅的收納與強悍效能，是一台能滿足整個桌面所有設備充電需求的旗艦產品。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=CXP1v--0cs4">https://www.youtube.com/watch?v=CXP1v--0cs4</a></p><p>4伸缩线200W倍思飓风8号桌面充 还支持小米90W超级快充</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/CXP1v--0cs4/hqdefault.jpg"/>
+      <pubDate>2026-12-16T04:30:23.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[一比一正方形显示器 你肯定没见过 开个大眼儿]]></title>
+      <link>https://www.youtube.com/watch?v=GcySBJh6cL0</link>
+      <itunes:title><![CDATA[一比一正方形显示器 你肯定没见过 开个大眼儿]]></itunes:title>
+      <itunes:author><![CDATA[老张是大佬]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/GcySBJh6cL0/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=GcySBJh6cL0">https://www.youtube.com/watch?v=GcySBJh6cL0</a></p>我目前無法產生這段影片的摘要，因為對話中只有影片的中繼資料（標題、頻道、時長等），沒有實際的聲音檔案，我也無法直接聽取影片內容。 從中繼資料能確認的資訊有： - **標題**：一比一正方形显示器 你肯定没见过 开个大眼儿 - **頻道**：老张是大佬 - **時長**：約 3 分 19 秒（199 秒） 如果只根據標題來寫，內容會是我的推測，不是影片的實際內容，所以我不會這樣做。 請您提供以下其中一項，我就能依照指定格式產生摘要： 1. **聲音檔案**（如 mp3、wav、m4a 等） 2. **影片字幕或逐字稿**（SRT、VTT 或純文字都可以） 收到後，我會用第三人稱、繁體中文撰寫摘要，並依照您指定的 HTML 格式，以單行輸出。<hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=GcySBJh6cL0">https://www.youtube.com/watch?v=GcySBJh6cL0</a></p><p>一比一正方形显示器 你肯定没见过 开个大眼儿</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/GcySBJh6cL0/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=GcySBJh6cL0">https://www.youtube.com/watch?v=GcySBJh6cL0</a></p>我目前無法產生這段影片的摘要，因為對話中只有影片的中繼資料（標題、頻道、時長等），沒有實際的聲音檔案，我也無法直接聽取影片內容。 從中繼資料能確認的資訊有： - **標題**：一比一正方形显示器 你肯定没见过 开个大眼儿 - **頻道**：老张是大佬 - **時長**：約 3 分 19 秒（199 秒） 如果只根據標題來寫，內容會是我的推測，不是影片的實際內容，所以我不會這樣做。 請您提供以下其中一項，我就能依照指定格式產生摘要： 1. **聲音檔案**（如 mp3、wav、m4a 等） 2. **影片字幕或逐字稿**（SRT、VTT 或純文字都可以） 收到後，我會用第三人稱、繁體中文撰寫摘要，並依照您指定的 HTML 格式，以單行輸出。<hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=GcySBJh6cL0">https://www.youtube.com/watch?v=GcySBJh6cL0</a></p><p>一比一正方形显示器 你肯定没见过 开个大眼儿</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/GcySBJh6cL0/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=GcySBJh6cL0">https://www.youtube.com/watch?v=GcySBJh6cL0</a></p>我目前無法產生這段影片的摘要，因為對話中只有影片的中繼資料（標題、頻道、時長等），沒有實際的聲音檔案，我也無法直接聽取影片內容。 從中繼資料能確認的資訊有： - **標題**：一比一正方形显示器 你肯定没见过 开个大眼儿 - **頻道**：老张是大佬 - **時長**：約 3 分 19 秒（199 秒） 如果只根據標題來寫，內容會是我的推測，不是影片的實際內容，所以我不會這樣做。 請您提供以下其中一項，我就能依照指定格式產生摘要： 1. **聲音檔案**（如 mp3、wav、m4a 等） 2. **影片字幕或逐字稿**（SRT、VTT 或純文字都可以） 收到後，我會用第三人稱、繁體中文撰寫摘要，並依照您指定的 HTML 格式，以單行輸出。<hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=GcySBJh6cL0">https://www.youtube.com/watch?v=GcySBJh6cL0</a></p><p>一比一正方形显示器 你肯定没见过 开个大眼儿</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/GcySBJh6cL0/hqdefault.jpg"/>
+      <pubDate>2026-12-15T04:30:15.000Z</pubDate>
+    </item></channel>
+</rss>
